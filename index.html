@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Enter Your Name</h1>    
+
+    <form id="nameForm">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required>
+
+        <label for="middleName">Middle Name:</label>
+        <input type="text" id="middleName" name="middleName" required>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required>
+
+        <label for="mail">Mail:</label>
+        <input type="email" id="mail" name="mail" required>
+
+        <button type="submit" id="submitBtn">Submit</button>
+    </form>
+
+    <button id="adminLogin">Admin Login</button>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<div class="popup" id="popup">
+    <h2>Submitted Details</h2>
+    <p id="details"></p>
+    <button onclick="updateCurrent()">Update</button>
+    <button onclick="deleteCurrent()">Delete</button>
+    <button onclick="closePopup()">Close</button>
+    <button id="find-me">Show my location</button><br />
+        <p id="status"></p>
+        <a id="map-link" href="" target="_blank"></a>
+
+</div>
+
+<div class="overlay" id="adminOverlay"></div>
+
+<div class="popup" id="adminPopup">
+    <h2>Admin Login</h2>
+    <form id="adminForm">
+        <label for="adminPassword">Password:</label>
+        <input type="password" id="adminPassword" required>
+        <button type="submit">Login</button>
+    </form>
+    <div id="errorMessage" style="color: red; margin-top: 10px;"></div>
+    <button onclick="closeAdminPopup()" style="margin-top: 10px;">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
